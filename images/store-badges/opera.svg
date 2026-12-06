@@ -1,0 +1,1453 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="Layer_1"
+   data-name="Layer 1"
+   viewBox="0 0 940 315"
+   version="1.1"
+   width="940"
+   height="315"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs308">
+    <style
+       id="style1">
+      .cls-1 {
+        fill: url(#Adsız_degrade_17-2);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #ff1b2d;
+      }
+
+      .cls-3 {
+        fill: url(#Adsız_degrade_16);
+      }
+
+      .cls-5 {
+        fill: url(#Adsız_degrade_16-2);
+      }
+
+      .cls-6 {
+        fill: #fff;
+      }
+
+      .cls-7 {
+        fill: #a6a6a6;
+      }
+
+      .cls-8 {
+        fill: url(#Adsız_degrade_17);
+      }
+    </style>
+    <linearGradient
+       id="Adsız_degrade_16"
+       data-name="Adsız degrade 16"
+       x1="108.23"
+       y1="360.09"
+       x2="108.23"
+       y2="176.7"
+       gradientTransform="matrix(1,0,0,-1,24.94,952.36)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#ff1b2d"
+         id="stop1" />
+      <stop
+         offset=".25"
+         stop-color="#ff1b2d"
+         id="stop2" />
+      <stop
+         offset=".31"
+         stop-color="#ff1b2d"
+         id="stop3" />
+      <stop
+         offset=".34"
+         stop-color="#ff1b2d"
+         id="stop4" />
+      <stop
+         offset=".38"
+         stop-color="#fe1b2d"
+         id="stop5" />
+      <stop
+         offset=".39"
+         stop-color="#fd1a2d"
+         id="stop6" />
+      <stop
+         offset=".41"
+         stop-color="#fd1a2c"
+         id="stop7" />
+      <stop
+         offset=".42"
+         stop-color="#fc1a2c"
+         id="stop8" />
+      <stop
+         offset=".44"
+         stop-color="#fb1a2c"
+         id="stop9" />
+      <stop
+         offset=".45"
+         stop-color="#fa1a2c"
+         id="stop10" />
+      <stop
+         offset=".45"
+         stop-color="#fa192c"
+         id="stop11" />
+      <stop
+         offset=".46"
+         stop-color="#f9192b"
+         id="stop12" />
+      <stop
+         offset=".47"
+         stop-color="#f9192b"
+         id="stop13" />
+      <stop
+         offset=".48"
+         stop-color="#f8192b"
+         id="stop14" />
+      <stop
+         offset=".48"
+         stop-color="#f8192b"
+         id="stop15" />
+      <stop
+         offset=".49"
+         stop-color="#f7192b"
+         id="stop16" />
+      <stop
+         offset=".5"
+         stop-color="#f6182b"
+         id="stop17" />
+      <stop
+         offset=".51"
+         stop-color="#f6182a"
+         id="stop18" />
+      <stop
+         offset=".52"
+         stop-color="#f5182a"
+         id="stop19" />
+      <stop
+         offset=".52"
+         stop-color="#f4182a"
+         id="stop20" />
+      <stop
+         offset=".53"
+         stop-color="#f4172a"
+         id="stop21" />
+      <stop
+         offset=".54"
+         stop-color="#f3172a"
+         id="stop22" />
+      <stop
+         offset=".55"
+         stop-color="#f21729"
+         id="stop23" />
+      <stop
+         offset=".55"
+         stop-color="#f11729"
+         id="stop24" />
+      <stop
+         offset=".56"
+         stop-color="#f01729"
+         id="stop25" />
+      <stop
+         offset=".57"
+         stop-color="#f01629"
+         id="stop26" />
+      <stop
+         offset=".58"
+         stop-color="#ef1628"
+         id="stop27" />
+      <stop
+         offset=".59"
+         stop-color="#ee1628"
+         id="stop28" />
+      <stop
+         offset=".59"
+         stop-color="#ed1528"
+         id="stop29" />
+      <stop
+         offset=".6"
+         stop-color="#ec1528"
+         id="stop30" />
+      <stop
+         offset=".61"
+         stop-color="#eb1527"
+         id="stop31" />
+      <stop
+         offset=".62"
+         stop-color="#ea1527"
+         id="stop32" />
+      <stop
+         offset=".62"
+         stop-color="#e91427"
+         id="stop33" />
+      <stop
+         offset=".63"
+         stop-color="#e81427"
+         id="stop34" />
+      <stop
+         offset=".63"
+         stop-color="#e81426"
+         id="stop35" />
+      <stop
+         offset=".64"
+         stop-color="#e71426"
+         id="stop36" />
+      <stop
+         offset=".64"
+         stop-color="#e71426"
+         id="stop37" />
+      <stop
+         offset=".64"
+         stop-color="#e61326"
+         id="stop38" />
+      <stop
+         offset=".65"
+         stop-color="#e61326"
+         id="stop39" />
+      <stop
+         offset=".65"
+         stop-color="#e51326"
+         id="stop40" />
+      <stop
+         offset=".66"
+         stop-color="#e51326"
+         id="stop41" />
+      <stop
+         offset=".66"
+         stop-color="#e41325"
+         id="stop42" />
+      <stop
+         offset=".66"
+         stop-color="#e41325"
+         id="stop43" />
+      <stop
+         offset=".67"
+         stop-color="#e31225"
+         id="stop44" />
+      <stop
+         offset=".67"
+         stop-color="#e21225"
+         id="stop45" />
+      <stop
+         offset=".68"
+         stop-color="#e21225"
+         id="stop46" />
+      <stop
+         offset=".68"
+         stop-color="#e11225"
+         id="stop47" />
+      <stop
+         offset=".68"
+         stop-color="#e11224"
+         id="stop48" />
+      <stop
+         offset=".69"
+         stop-color="#e01224"
+         id="stop49" />
+      <stop
+         offset=".69"
+         stop-color="#e01124"
+         id="stop50" />
+      <stop
+         offset=".7"
+         stop-color="#df1124"
+         id="stop51" />
+      <stop
+         offset=".7"
+         stop-color="#de1124"
+         id="stop52" />
+      <stop
+         offset=".7"
+         stop-color="#de1124"
+         id="stop53" />
+      <stop
+         offset=".71"
+         stop-color="#dd1123"
+         id="stop54" />
+      <stop
+         offset=".71"
+         stop-color="#dd1023"
+         id="stop55" />
+      <stop
+         offset=".71"
+         stop-color="#dc1023"
+         id="stop56" />
+      <stop
+         offset=".72"
+         stop-color="#db1023"
+         id="stop57" />
+      <stop
+         offset=".72"
+         stop-color="#db1023"
+         id="stop58" />
+      <stop
+         offset=".73"
+         stop-color="#da1023"
+         id="stop59" />
+      <stop
+         offset=".73"
+         stop-color="#da1022"
+         id="stop60" />
+      <stop
+         offset=".73"
+         stop-color="#d90f22"
+         id="stop61" />
+      <stop
+         offset=".74"
+         stop-color="#d80f22"
+         id="stop62" />
+      <stop
+         offset=".74"
+         stop-color="#d80f22"
+         id="stop63" />
+      <stop
+         offset=".75"
+         stop-color="#d70f22"
+         id="stop64" />
+      <stop
+         offset=".75"
+         stop-color="#d60f21"
+         id="stop65" />
+      <stop
+         offset=".75"
+         stop-color="#d60e21"
+         id="stop66" />
+      <stop
+         offset=".76"
+         stop-color="#d50e21"
+         id="stop67" />
+      <stop
+         offset=".76"
+         stop-color="#d40e21"
+         id="stop68" />
+      <stop
+         offset=".77"
+         stop-color="#d40e21"
+         id="stop69" />
+      <stop
+         offset=".77"
+         stop-color="#d30e21"
+         id="stop70" />
+      <stop
+         offset=".77"
+         stop-color="#d20d20"
+         id="stop71" />
+      <stop
+         offset=".78"
+         stop-color="#d20d20"
+         id="stop72" />
+      <stop
+         offset=".78"
+         stop-color="#d10d20"
+         id="stop73" />
+      <stop
+         offset=".79"
+         stop-color="#d00d20"
+         id="stop74" />
+      <stop
+         offset=".79"
+         stop-color="#d00c20"
+         id="stop75" />
+      <stop
+         offset=".79"
+         stop-color="#cf0c1f"
+         id="stop76" />
+      <stop
+         offset=".8"
+         stop-color="#ce0c1f"
+         id="stop77" />
+      <stop
+         offset=".8"
+         stop-color="#ce0c1f"
+         id="stop78" />
+      <stop
+         offset=".8"
+         stop-color="#cd0c1f"
+         id="stop79" />
+      <stop
+         offset=".81"
+         stop-color="#cc0b1f"
+         id="stop80" />
+      <stop
+         offset=".81"
+         stop-color="#cb0b1e"
+         id="stop81" />
+      <stop
+         offset=".82"
+         stop-color="#cb0b1e"
+         id="stop82" />
+      <stop
+         offset=".82"
+         stop-color="#ca0b1e"
+         id="stop83" />
+      <stop
+         offset=".82"
+         stop-color="#c90a1e"
+         id="stop84" />
+      <stop
+         offset=".83"
+         stop-color="#c80a1e"
+         id="stop85" />
+      <stop
+         offset=".83"
+         stop-color="#c80a1d"
+         id="stop86" />
+      <stop
+         offset=".84"
+         stop-color="#c70a1d"
+         id="stop87" />
+      <stop
+         offset=".84"
+         stop-color="#c60a1d"
+         id="stop88" />
+      <stop
+         offset=".84"
+         stop-color="#c5091d"
+         id="stop89" />
+      <stop
+         offset=".85"
+         stop-color="#c5091c"
+         id="stop90" />
+      <stop
+         offset=".85"
+         stop-color="#c4091c"
+         id="stop91" />
+      <stop
+         offset=".86"
+         stop-color="#c3091c"
+         id="stop92" />
+      <stop
+         offset=".86"
+         stop-color="#c2081c"
+         id="stop93" />
+      <stop
+         offset=".86"
+         stop-color="#c2081c"
+         id="stop94" />
+      <stop
+         offset=".87"
+         stop-color="#c1081b"
+         id="stop95" />
+      <stop
+         offset=".87"
+         stop-color="#c0081b"
+         id="stop96" />
+      <stop
+         offset=".88"
+         stop-color="#bf071b"
+         id="stop97" />
+      <stop
+         offset=".88"
+         stop-color="#be071b"
+         id="stop98" />
+      <stop
+         offset=".88"
+         stop-color="#be071a"
+         id="stop99" />
+      <stop
+         offset=".89"
+         stop-color="#bd071a"
+         id="stop100" />
+      <stop
+         offset=".89"
+         stop-color="#bc061a"
+         id="stop101" />
+      <stop
+         offset=".89"
+         stop-color="#bb061a"
+         id="stop102" />
+      <stop
+         offset=".9"
+         stop-color="#ba061a"
+         id="stop103" />
+      <stop
+         offset=".9"
+         stop-color="#ba0619"
+         id="stop104" />
+      <stop
+         offset=".91"
+         stop-color="#b90519"
+         id="stop105" />
+      <stop
+         offset=".91"
+         stop-color="#b80519"
+         id="stop106" />
+      <stop
+         offset=".91"
+         stop-color="#b70519"
+         id="stop107" />
+      <stop
+         offset=".92"
+         stop-color="#b60518"
+         id="stop108" />
+      <stop
+         offset=".92"
+         stop-color="#b50418"
+         id="stop109" />
+      <stop
+         offset=".93"
+         stop-color="#b50418"
+         id="stop110" />
+      <stop
+         offset=".93"
+         stop-color="#b40418"
+         id="stop111" />
+      <stop
+         offset=".93"
+         stop-color="#b30417"
+         id="stop112" />
+      <stop
+         offset=".94"
+         stop-color="#b20317"
+         id="stop113" />
+      <stop
+         offset=".94"
+         stop-color="#b10317"
+         id="stop114" />
+      <stop
+         offset=".95"
+         stop-color="#b00317"
+         id="stop115" />
+      <stop
+         offset=".95"
+         stop-color="#af0316"
+         id="stop116" />
+      <stop
+         offset=".95"
+         stop-color="#ae0216"
+         id="stop117" />
+      <stop
+         offset=".96"
+         stop-color="#ae0216"
+         id="stop118" />
+      <stop
+         offset=".96"
+         stop-color="#ad0216"
+         id="stop119" />
+      <stop
+         offset=".96"
+         stop-color="#ac0115"
+         id="stop120" />
+      <stop
+         offset=".97"
+         stop-color="#ab0115"
+         id="stop121" />
+      <stop
+         offset=".97"
+         stop-color="#aa0115"
+         id="stop122" />
+      <stop
+         offset=".98"
+         stop-color="#a90115"
+         id="stop123" />
+      <stop
+         offset=".98"
+         stop-color="#a80014"
+         id="stop124" />
+      <stop
+         offset=".98"
+         stop-color="#a70014"
+         id="stop125" />
+      <stop
+         offset="1"
+         stop-color="#a70014"
+         id="stop126" />
+    </linearGradient>
+    <linearGradient
+       id="Adsız_degrade_17"
+       data-name="Adsız degrade 17"
+       x1="154.28"
+       y1="347.98001"
+       x2="154.28"
+       y2="188.8"
+       gradientTransform="matrix(1,0,0,-1,24.94,952.36)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#9c0000"
+         id="stop127" />
+      <stop
+         offset="0"
+         stop-color="#9c0000"
+         id="stop128" />
+      <stop
+         offset=".01"
+         stop-color="#9d0000"
+         id="stop129" />
+      <stop
+         offset=".02"
+         stop-color="#9d0101"
+         id="stop130" />
+      <stop
+         offset=".02"
+         stop-color="#9e0101"
+         id="stop131" />
+      <stop
+         offset=".02"
+         stop-color="#9e0202"
+         id="stop132" />
+      <stop
+         offset=".03"
+         stop-color="#9f0202"
+         id="stop133" />
+      <stop
+         offset=".03"
+         stop-color="#9f0202"
+         id="stop134" />
+      <stop
+         offset=".04"
+         stop-color="#a00303"
+         id="stop135" />
+      <stop
+         offset=".04"
+         stop-color="#a00303"
+         id="stop136" />
+      <stop
+         offset=".04"
+         stop-color="#a10404"
+         id="stop137" />
+      <stop
+         offset=".05"
+         stop-color="#a10404"
+         id="stop138" />
+      <stop
+         offset=".05"
+         stop-color="#a20505"
+         id="stop139" />
+      <stop
+         offset=".05"
+         stop-color="#a30505"
+         id="stop140" />
+      <stop
+         offset=".06"
+         stop-color="#a30505"
+         id="stop141" />
+      <stop
+         offset=".06"
+         stop-color="#a40606"
+         id="stop142" />
+      <stop
+         offset=".07"
+         stop-color="#a40606"
+         id="stop143" />
+      <stop
+         offset=".07"
+         stop-color="#a50707"
+         id="stop144" />
+      <stop
+         offset=".07"
+         stop-color="#a50707"
+         id="stop145" />
+      <stop
+         offset=".08"
+         stop-color="#a60808"
+         id="stop146" />
+      <stop
+         offset=".08"
+         stop-color="#a70808"
+         id="stop147" />
+      <stop
+         offset=".09"
+         stop-color="#a70808"
+         id="stop148" />
+      <stop
+         offset=".09"
+         stop-color="#a80909"
+         id="stop149" />
+      <stop
+         offset=".09"
+         stop-color="#a80909"
+         id="stop150" />
+      <stop
+         offset=".1"
+         stop-color="#a90a0a"
+         id="stop151" />
+      <stop
+         offset=".1"
+         stop-color="#a90a0a"
+         id="stop152" />
+      <stop
+         offset=".11"
+         stop-color="#aa0b0b"
+         id="stop153" />
+      <stop
+         offset=".11"
+         stop-color="#aa0b0b"
+         id="stop154" />
+      <stop
+         offset=".11"
+         stop-color="#ab0b0b"
+         id="stop155" />
+      <stop
+         offset=".12"
+         stop-color="#ac0c0c"
+         id="stop156" />
+      <stop
+         offset=".12"
+         stop-color="#ac0c0c"
+         id="stop157" />
+      <stop
+         offset=".12"
+         stop-color="#ad0d0d"
+         id="stop158" />
+      <stop
+         offset=".13"
+         stop-color="#ad0d0d"
+         id="stop159" />
+      <stop
+         offset=".13"
+         stop-color="#ae0d0d"
+         id="stop160" />
+      <stop
+         offset=".14"
+         stop-color="#ae0e0e"
+         id="stop161" />
+      <stop
+         offset=".14"
+         stop-color="#af0e0e"
+         id="stop162" />
+      <stop
+         offset=".14"
+         stop-color="#af0f0f"
+         id="stop163" />
+      <stop
+         offset=".15"
+         stop-color="#b00f0f"
+         id="stop164" />
+      <stop
+         offset=".15"
+         stop-color="#b11010"
+         id="stop165" />
+      <stop
+         offset=".16"
+         stop-color="#b11010"
+         id="stop166" />
+      <stop
+         offset=".16"
+         stop-color="#b21010"
+         id="stop167" />
+      <stop
+         offset=".16"
+         stop-color="#b21111"
+         id="stop168" />
+      <stop
+         offset=".17"
+         stop-color="#b31111"
+         id="stop169" />
+      <stop
+         offset=".17"
+         stop-color="#b31212"
+         id="stop170" />
+      <stop
+         offset=".18"
+         stop-color="#b41212"
+         id="stop171" />
+      <stop
+         offset=".18"
+         stop-color="#b51313"
+         id="stop172" />
+      <stop
+         offset=".18"
+         stop-color="#b51313"
+         id="stop173" />
+      <stop
+         offset=".19"
+         stop-color="#b61313"
+         id="stop174" />
+      <stop
+         offset=".19"
+         stop-color="#b61414"
+         id="stop175" />
+      <stop
+         offset=".2"
+         stop-color="#b71414"
+         id="stop176" />
+      <stop
+         offset=".2"
+         stop-color="#b71515"
+         id="stop177" />
+      <stop
+         offset=".2"
+         stop-color="#b81515"
+         id="stop178" />
+      <stop
+         offset=".21"
+         stop-color="#b81616"
+         id="stop179" />
+      <stop
+         offset=".21"
+         stop-color="#b91616"
+         id="stop180" />
+      <stop
+         offset=".21"
+         stop-color="#ba1616"
+         id="stop181" />
+      <stop
+         offset=".22"
+         stop-color="#ba1717"
+         id="stop182" />
+      <stop
+         offset=".22"
+         stop-color="#bb1717"
+         id="stop183" />
+      <stop
+         offset=".23"
+         stop-color="#bb1818"
+         id="stop184" />
+      <stop
+         offset=".23"
+         stop-color="#bc1818"
+         id="stop185" />
+      <stop
+         offset=".23"
+         stop-color="#bc1919"
+         id="stop186" />
+      <stop
+         offset=".24"
+         stop-color="#bd1919"
+         id="stop187" />
+      <stop
+         offset=".24"
+         stop-color="#bd1919"
+         id="stop188" />
+      <stop
+         offset=".25"
+         stop-color="#be1a1a"
+         id="stop189" />
+      <stop
+         offset=".25"
+         stop-color="#bf1a1a"
+         id="stop190" />
+      <stop
+         offset=".25"
+         stop-color="#bf1b1b"
+         id="stop191" />
+      <stop
+         offset=".26"
+         stop-color="#c01b1b"
+         id="stop192" />
+      <stop
+         offset=".26"
+         stop-color="#c01b1b"
+         id="stop193" />
+      <stop
+         offset=".27"
+         stop-color="#c11c1c"
+         id="stop194" />
+      <stop
+         offset=".27"
+         stop-color="#c11c1c"
+         id="stop195" />
+      <stop
+         offset=".27"
+         stop-color="#c21d1d"
+         id="stop196" />
+      <stop
+         offset=".28"
+         stop-color="#c21d1d"
+         id="stop197" />
+      <stop
+         offset=".28"
+         stop-color="#c31e1e"
+         id="stop198" />
+      <stop
+         offset=".29"
+         stop-color="#c41e1e"
+         id="stop199" />
+      <stop
+         offset=".29"
+         stop-color="#c41e1e"
+         id="stop200" />
+      <stop
+         offset=".29"
+         stop-color="#c51f1f"
+         id="stop201" />
+      <stop
+         offset=".3"
+         stop-color="#c51f1f"
+         id="stop202" />
+      <stop
+         offset=".3"
+         stop-color="#c62020"
+         id="stop203" />
+      <stop
+         offset=".3"
+         stop-color="#c62020"
+         id="stop204" />
+      <stop
+         offset=".31"
+         stop-color="#c72121"
+         id="stop205" />
+      <stop
+         offset=".31"
+         stop-color="#c82121"
+         id="stop206" />
+      <stop
+         offset=".32"
+         stop-color="#c82121"
+         id="stop207" />
+      <stop
+         offset=".32"
+         stop-color="#c92222"
+         id="stop208" />
+      <stop
+         offset=".32"
+         stop-color="#c92222"
+         id="stop209" />
+      <stop
+         offset=".33"
+         stop-color="#ca2323"
+         id="stop210" />
+      <stop
+         offset=".33"
+         stop-color="#ca2323"
+         id="stop211" />
+      <stop
+         offset=".34"
+         stop-color="#cb2424"
+         id="stop212" />
+      <stop
+         offset=".34"
+         stop-color="#cb2424"
+         id="stop213" />
+      <stop
+         offset=".34"
+         stop-color="#cc2424"
+         id="stop214" />
+      <stop
+         offset=".35"
+         stop-color="#cd2525"
+         id="stop215" />
+      <stop
+         offset=".35"
+         stop-color="#cd2525"
+         id="stop216" />
+      <stop
+         offset=".36"
+         stop-color="#ce2626"
+         id="stop217" />
+      <stop
+         offset=".36"
+         stop-color="#ce2626"
+         id="stop218" />
+      <stop
+         offset=".36"
+         stop-color="#cf2626"
+         id="stop219" />
+      <stop
+         offset=".37"
+         stop-color="#cf2727"
+         id="stop220" />
+      <stop
+         offset=".37"
+         stop-color="#d02727"
+         id="stop221" />
+      <stop
+         offset=".38"
+         stop-color="#d02828"
+         id="stop222" />
+      <stop
+         offset=".38"
+         stop-color="#d12828"
+         id="stop223" />
+      <stop
+         offset=".38"
+         stop-color="#d22929"
+         id="stop224" />
+      <stop
+         offset=".39"
+         stop-color="#d22929"
+         id="stop225" />
+      <stop
+         offset=".39"
+         stop-color="#d32929"
+         id="stop226" />
+      <stop
+         offset=".39"
+         stop-color="#d32a2a"
+         id="stop227" />
+      <stop
+         offset=".4"
+         stop-color="#d42a2a"
+         id="stop228" />
+      <stop
+         offset=".4"
+         stop-color="#d42b2b"
+         id="stop229" />
+      <stop
+         offset=".41"
+         stop-color="#d52b2b"
+         id="stop230" />
+      <stop
+         offset=".41"
+         stop-color="#d62c2c"
+         id="stop231" />
+      <stop
+         offset=".41"
+         stop-color="#d62c2c"
+         id="stop232" />
+      <stop
+         offset=".42"
+         stop-color="#d72c2c"
+         id="stop233" />
+      <stop
+         offset=".42"
+         stop-color="#d72d2d"
+         id="stop234" />
+      <stop
+         offset=".43"
+         stop-color="#d82d2d"
+         id="stop235" />
+      <stop
+         offset=".43"
+         stop-color="#d82e2e"
+         id="stop236" />
+      <stop
+         offset=".43"
+         stop-color="#d92e2e"
+         id="stop237" />
+      <stop
+         offset=".44"
+         stop-color="#d92f2f"
+         id="stop238" />
+      <stop
+         offset=".44"
+         stop-color="#da2f2f"
+         id="stop239" />
+      <stop
+         offset=".45"
+         stop-color="#db2f2f"
+         id="stop240" />
+      <stop
+         offset=".45"
+         stop-color="#db3030"
+         id="stop241" />
+      <stop
+         offset=".45"
+         stop-color="#dc3030"
+         id="stop242" />
+      <stop
+         offset=".46"
+         stop-color="#dc3131"
+         id="stop243" />
+      <stop
+         offset=".46"
+         stop-color="#dd3131"
+         id="stop244" />
+      <stop
+         offset=".46"
+         stop-color="#dd3232"
+         id="stop245" />
+      <stop
+         offset=".47"
+         stop-color="#de3232"
+         id="stop246" />
+      <stop
+         offset=".47"
+         stop-color="#de3232"
+         id="stop247" />
+      <stop
+         offset=".48"
+         stop-color="#df3333"
+         id="stop248" />
+      <stop
+         offset=".48"
+         stop-color="#e03333"
+         id="stop249" />
+      <stop
+         offset=".48"
+         stop-color="#e03434"
+         id="stop250" />
+      <stop
+         offset=".49"
+         stop-color="#e13434"
+         id="stop251" />
+      <stop
+         offset=".49"
+         stop-color="#e13434"
+         id="stop252" />
+      <stop
+         offset=".5"
+         stop-color="#e23535"
+         id="stop253" />
+      <stop
+         offset=".5"
+         stop-color="#e23535"
+         id="stop254" />
+      <stop
+         offset=".5"
+         stop-color="#e33636"
+         id="stop255" />
+      <stop
+         offset=".51"
+         stop-color="#e43636"
+         id="stop256" />
+      <stop
+         offset=".51"
+         stop-color="#e43737"
+         id="stop257" />
+      <stop
+         offset=".52"
+         stop-color="#e53737"
+         id="stop258" />
+      <stop
+         offset=".52"
+         stop-color="#e53737"
+         id="stop259" />
+      <stop
+         offset=".52"
+         stop-color="#e63838"
+         id="stop260" />
+      <stop
+         offset=".53"
+         stop-color="#e63838"
+         id="stop261" />
+      <stop
+         offset=".53"
+         stop-color="#e73939"
+         id="stop262" />
+      <stop
+         offset=".54"
+         stop-color="#e73939"
+         id="stop263" />
+      <stop
+         offset=".54"
+         stop-color="#e83a3a"
+         id="stop264" />
+      <stop
+         offset=".54"
+         stop-color="#e93a3a"
+         id="stop265" />
+      <stop
+         offset=".55"
+         stop-color="#e93a3a"
+         id="stop266" />
+      <stop
+         offset=".55"
+         stop-color="#ea3b3b"
+         id="stop267" />
+      <stop
+         offset=".55"
+         stop-color="#ea3b3b"
+         id="stop268" />
+      <stop
+         offset=".56"
+         stop-color="#eb3c3c"
+         id="stop269" />
+      <stop
+         offset=".56"
+         stop-color="#eb3c3c"
+         id="stop270" />
+      <stop
+         offset=".57"
+         stop-color="#ec3d3d"
+         id="stop271" />
+      <stop
+         offset=".57"
+         stop-color="#ec3d3d"
+         id="stop272" />
+      <stop
+         offset=".57"
+         stop-color="#ed3d3d"
+         id="stop273" />
+      <stop
+         offset=".58"
+         stop-color="#ee3e3e"
+         id="stop274" />
+      <stop
+         offset=".58"
+         stop-color="#ee3e3e"
+         id="stop275" />
+      <stop
+         offset=".59"
+         stop-color="#ef3f3f"
+         id="stop276" />
+      <stop
+         offset=".59"
+         stop-color="#ef3f3f"
+         id="stop277" />
+      <stop
+         offset=".59"
+         stop-color="#f03f3f"
+         id="stop278" />
+      <stop
+         offset=".6"
+         stop-color="#f04040"
+         id="stop279" />
+      <stop
+         offset=".6"
+         stop-color="#f14040"
+         id="stop280" />
+      <stop
+         offset=".61"
+         stop-color="#f14141"
+         id="stop281" />
+      <stop
+         offset=".61"
+         stop-color="#f24141"
+         id="stop282" />
+      <stop
+         offset=".61"
+         stop-color="#f34242"
+         id="stop283" />
+      <stop
+         offset=".62"
+         stop-color="#f34242"
+         id="stop284" />
+      <stop
+         offset=".62"
+         stop-color="#f44242"
+         id="stop285" />
+      <stop
+         offset=".62"
+         stop-color="#f44343"
+         id="stop286" />
+      <stop
+         offset=".63"
+         stop-color="#f54343"
+         id="stop287" />
+      <stop
+         offset=".63"
+         stop-color="#f54444"
+         id="stop288" />
+      <stop
+         offset=".64"
+         stop-color="#f64444"
+         id="stop289" />
+      <stop
+         offset=".64"
+         stop-color="#f74545"
+         id="stop290" />
+      <stop
+         offset=".64"
+         stop-color="#f74545"
+         id="stop291" />
+      <stop
+         offset=".65"
+         stop-color="#f84545"
+         id="stop292" />
+      <stop
+         offset=".65"
+         stop-color="#f84646"
+         id="stop293" />
+      <stop
+         offset=".66"
+         stop-color="#f94646"
+         id="stop294" />
+      <stop
+         offset=".66"
+         stop-color="#f94747"
+         id="stop295" />
+      <stop
+         offset=".66"
+         stop-color="#fa4747"
+         id="stop296" />
+      <stop
+         offset=".67"
+         stop-color="#fa4848"
+         id="stop297" />
+      <stop
+         offset=".67"
+         stop-color="#fb4848"
+         id="stop298" />
+      <stop
+         offset=".68"
+         stop-color="#fc4848"
+         id="stop299" />
+      <stop
+         offset=".68"
+         stop-color="#fc4949"
+         id="stop300" />
+      <stop
+         offset=".68"
+         stop-color="#fd4949"
+         id="stop301" />
+      <stop
+         offset=".69"
+         stop-color="#fd4a4a"
+         id="stop302" />
+      <stop
+         offset=".69"
+         stop-color="#fe4a4a"
+         id="stop303" />
+      <stop
+         offset=".7"
+         stop-color="#fe4b4b"
+         id="stop304" />
+      <stop
+         offset=".7"
+         stop-color="#ff4b4b"
+         id="stop305" />
+      <stop
+         offset=".72"
+         stop-color="#ff4b4b"
+         id="stop306" />
+      <stop
+         offset=".75"
+         stop-color="#ff4b4b"
+         id="stop307" />
+      <stop
+         offset="1"
+         stop-color="#ff4b4b"
+         id="stop308" />
+    </linearGradient>
+    <linearGradient
+       id="Adsız_degrade_16-2"
+       data-name="Adsız degrade 16"
+       x1="104.03"
+       y1="765.60999"
+       x2="104.03"
+       y2="593.35999"
+       xlink:href="#Ads%C4%B1z_degrade_16" />
+    <linearGradient
+       id="Adsız_degrade_17-2"
+       data-name="Adsız degrade 17"
+       x1="147.28"
+       y1="754.23999"
+       x2="147.28"
+       y2="604.72998"
+       xlink:href="#Ads%C4%B1z_degrade_17" />
+    <linearGradient
+       xlink:href="#Ads%C4%B1z_degrade_16"
+       id="linearGradient361"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,-1,24.94,952.36)"
+       x1="108.23"
+       y1="360.09"
+       x2="108.23"
+       y2="176.7" />
+    <linearGradient
+       xlink:href="#Ads%C4%B1z_degrade_17"
+       id="linearGradient362"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,-1,24.94,952.36)"
+       x1="154.28"
+       y1="347.98001"
+       x2="154.28"
+       y2="188.8" />
+  </defs>
+  <path
+     class="cls-7"
+     d="M 864.23,0.75 H 60.1 C 54.61,0.75 49.91,1.53 44.43,2.32 39.73,3.1 34.24,4.67 29.54,7.02 24.84,9.37 20.92,12.51 17,16.43 13.08,20.35 9.95,24.27 7.6,28.97 5.25,33.67 3.68,39.16 2.9,43.86 2.12,49.35 1.33,54.05 1.33,59.54 v 195.15 c 0,5.49 0.78,10.19 1.57,15.67 0.78,5.49 2.35,10.19 4.7,14.89 2.35,5.49 5.49,9.41 9.4,13.32 3.92,3.92 7.84,7.05 12.54,9.41 4.7,2.36 9.4,3.92 14.89,4.7 5.49,0.78 10.19,1.57 15.67,1.57 h 819.8 c 5.49,0 10.19,-0.78 15.67,-1.57 5.49,-0.78 10.19,-2.35 14.89,-4.7 4.7,-2.35 8.62,-5.49 12.54,-9.41 3.92,-3.92 7.05,-7.84 9.4,-12.54 2.35,-4.7 3.92,-9.4 4.7,-14.89 0.78,-5.49 1.57,-10.19 1.57,-15.67 V 59.53 c 0,-5.49 -0.78,-10.19 -1.57,-15.67 -0.78,-5.49 -2.35,-10.19 -4.7,-14.89 -4.7,-9.4 -12.54,-17.24 -21.94,-21.94 -4.7,-2.35 -9.4,-3.92 -14.89,-4.7 C 890.08,1.55 885.38,0.76 879.9,0.76 h -15.67 z"
+     id="path310" />
+  <path
+     class="cls-6"
+     d="m 67.16,307.19 h -7.05 c -4.7,0 -10.19,0 -14.89,-0.78 -4.7,-0.78 -8.62,-2.35 -13.32,-4.7 -3.92,-2.35 -7.84,-4.7 -10.97,-7.84 -3.13,-3.14 -5.49,-7.05 -7.84,-10.97 -2.35,-3.92 -3.92,-8.62 -3.92,-13.32 -0.78,-4.7 -1.57,-9.4 -1.57,-14.89 V 59.54 c 0,-4.7 0.78,-10.19 1.57,-14.89 1.57,-3.92 2.35,-8.62 4.7,-12.54 2.35,-3.92 4.7,-7.84 7.84,-10.97 3.14,-3.13 7.05,-5.49 10.97,-7.84 C 36.6,10.95 41.3,9.38 46,8.6 50.7,7.82 56.19,7.03 60.89,7.03 h 819.8 c 4.7,0 9.4,0.78 14.89,1.57 4.7,0.78 8.62,2.35 13.32,3.92 7.84,3.92 14.89,10.97 18.81,18.81 2.35,3.92 3.14,8.62 3.92,13.32 0.78,4.7 1.57,10.19 1.57,14.89 v 195.15 c 0,4.7 -0.78,9.4 -1.57,14.11 -0.78,4.7 -2.35,8.62 -3.92,13.32 -2.35,3.92 -4.7,7.84 -7.84,10.97 -3.14,3.13 -7.05,5.49 -10.97,7.84 -3.92,2.35 -8.62,3.92 -13.32,4.7 -4.7,0.78 -9.4,1.57 -14.89,1.57 H 67.16 Z"
+     id="path311" />
+  <g
+     id="g313"
+     transform="translate(-9.94,-530.47)">
+    <path
+       class="cls-3"
+       d="m 56.78,683.32 c 0.35,-50.34 41.27,-91.04 91.69,-91.04 0.06,0 0.12,0 0.17,0 0.06,0 0.12,0 0.18,0 23.34,0.08 44.62,8.89 60.76,23.33 -10.75,-7.13 -23.32,-11.23 -36.75,-11.23 -21.83,0 -41.39,10.83 -54.54,27.91 -10.14,11.97 -16.71,29.66 -17.16,49.51 v 4.32 c 0.45,19.86 7.02,37.55 17.16,49.52 13.15,17.08 32.71,27.91 54.54,27.91 13.43,0 25.99,-4.1 36.74,-11.23 -16.07,14.38 -37.23,23.17 -60.45,23.33 h -1.29 c -1.25,-0.01 -2.5,-0.05 -3.74,-0.11 C 95.7,773.27 57.12,733.49 56.77,684.62 v -1.31 z"
+       id="path312"
+       style="fill:url(#linearGradient361)" />
+    <path
+       class="cls-8"
+       d="m 149.43,616.38 c -11.86,0 -22.73,5.99 -31.14,15.92 13.15,-17.07 32.71,-27.91 54.54,-27.91 13.43,0 26,4.11 36.75,11.23 18.76,16.78 30.58,41.19 30.58,68.36 0,27.17 -11.82,51.56 -30.59,68.36 -10.74,7.13 -23.31,11.23 -36.74,11.23 -21.83,0 -41.39,-10.83 -54.54,-27.91 8.41,9.92 19.28,15.91 31.14,15.91 26.7,0 48.34,-30.26 48.34,-67.59 0,-37.33 -21.64,-67.6 -48.34,-67.6 z"
+       id="path313"
+       style="fill:url(#linearGradient362)" />
+  </g>
+  <path
+     class="cls-4"
+     d="m 255.37,196.28 c 0.7,-16.62 6.35,-28.24 18.96,-35.6 15.03,-8.77 32.89,-5.65 44.59,7.25 13.51,14.9 13.03,39 -1.06,53.02 -18.92,18.81 -49.24,12.59 -59.28,-12.34 -1.84,-4.57 -2.52,-9.61 -3.2,-12.34 z M 323,193.25 c -0.33,-2.3 -0.54,-4.63 -1.01,-6.9 -3.56,-17.25 -21.04,-28.41 -37.29,-23.88 -12.42,3.47 -19.52,12.1 -22.46,24.11 -2.91,11.86 0.29,22.46 9.04,31.01 9.1,8.89 22.03,11.11 32.85,6.13 11.85,-5.45 19.34,-17.63 18.86,-30.47 z"
+     id="path314" />
+  <path
+     class="cls-2"
+     d="m 721.56,187.38 c 0,-10.72 0.06,-20.65 -0.04,-30.58 -0.02,-2.22 0.52,-3.34 2.93,-3.34 2.42,0 3.17,0.95 3.17,3.39 -0.09,22.49 -0.05,44.97 -0.05,67.46 0,1.61 -0.08,3.22 -0.12,4.84 -0.04,1.65 -0.59,2.67 -2.51,2.75 -1.9,0.08 -2.89,-0.55 -2.98,-2.5 -0.1,-2.12 -0.27,-4.25 -0.44,-6.94 -1.02,0.79 -1.88,1.23 -2.42,1.91 -10.42,13.34 -32.08,11.42 -39.96,-6.43 -6.11,-13.86 -1.66,-30.91 10.47,-38.29 9.1,-5.54 21.68,-3.66 28.75,4.29 0.88,0.98 1.8,1.93 3.21,3.44 z m 0.42,17.68 c -0.32,-7.66 -2.62,-13.43 -7.46,-18.05 -6.81,-6.51 -17.74,-6.54 -24.65,-0.13 -8.12,7.52 -9.77,21.29 -3.77,31.41 5.61,9.45 17.94,12.2 26.84,5.73 6.71,-4.88 8.97,-11.99 9.04,-18.95 z"
+     id="path315" />
+  <path
+     class="cls-2"
+     d="m 721.56,187.38 c 0,-10.72 0.06,-20.65 -0.04,-30.58 -0.02,-2.22 0.52,-3.34 2.93,-3.34 2.42,0 3.17,0.95 3.17,3.39 -0.09,22.49 -0.05,44.97 -0.05,67.46 0,1.61 -0.08,3.22 -0.12,4.84 -0.04,1.65 -0.59,2.67 -2.51,2.75 -1.9,0.08 -2.89,-0.55 -2.98,-2.5 -0.1,-2.12 -0.27,-4.25 -0.44,-6.94 -1.02,0.79 -1.88,1.23 -2.42,1.91 -10.42,13.34 -32.08,11.42 -39.96,-6.43 -6.11,-13.86 -1.66,-30.91 10.47,-38.29 9.1,-5.54 21.68,-3.66 28.75,4.29 0.88,0.98 1.8,1.93 3.21,3.44 z m 0.42,17.68 c -0.32,-7.66 -2.62,-13.43 -7.46,-18.05 -6.81,-6.51 -17.74,-6.54 -24.65,-0.13 -8.12,7.52 -9.77,21.29 -3.77,31.41 5.61,9.45 17.94,12.2 26.84,5.73 6.71,-4.88 8.97,-11.99 9.04,-18.95 z"
+     id="path316" />
+  <path
+     class="cls-2"
+     d="m 661.18,186.43 c 0,-9.83 0.09,-19.66 -0.05,-29.49 -0.04,-3.06 0.57,-3.57 3.88,-3.42 1.45,0.06 2.2,0.74 2.19,2.39 -0.07,24.19 -0.1,48.38 -0.11,72.58 0,2.04 -0.38,3.54 -2.95,3.41 -1.48,-0.08 -2.4,-0.47 -2.51,-2.09 -0.14,-2.28 -0.35,-4.56 -0.57,-7.41 -1,0.82 -1.77,1.25 -2.26,1.88 -10.63,13.68 -32.73,11.42 -40.31,-6.97 -5.69,-13.8 -1.22,-30.36 10.63,-37.6 9.25,-5.65 21.79,-3.76 28.95,4.35 0.81,0.92 1.67,1.79 2.5,2.68 0.2,-0.1 0.41,-0.2 0.61,-0.3 z m -39.36,18.98 c 0.56,2.79 0.84,5.68 1.72,8.36 4.54,13.9 21.26,18.3 31.37,8.34 9.58,-9.44 8.66,-27.63 -1.83,-36.04 -7.05,-5.66 -17.35,-5.24 -23.84,1.04 -5.14,4.97 -7.1,11.23 -7.43,18.29 z"
+     id="path317" />
+  <path
+     class="cls-2"
+     d="m 661.18,186.43 c 0,-9.83 0.09,-19.66 -0.05,-29.49 -0.04,-3.06 0.57,-3.57 3.88,-3.42 1.45,0.06 2.2,0.74 2.19,2.39 -0.07,24.19 -0.1,48.38 -0.11,72.58 0,2.04 -0.38,3.54 -2.95,3.41 -1.48,-0.08 -2.4,-0.47 -2.51,-2.09 -0.14,-2.28 -0.35,-4.56 -0.57,-7.41 -1,0.82 -1.77,1.25 -2.26,1.88 -10.63,13.68 -32.73,11.42 -40.31,-6.97 -5.69,-13.8 -1.22,-30.36 10.63,-37.6 9.25,-5.65 21.79,-3.76 28.95,4.35 0.81,0.92 1.67,1.79 2.5,2.68 0.2,-0.1 0.41,-0.2 0.61,-0.3 z m -39.36,18.98 c 0.56,2.79 0.84,5.68 1.72,8.36 4.54,13.9 21.26,18.3 31.37,8.34 9.58,-9.44 8.66,-27.63 -1.83,-36.04 -7.05,-5.66 -17.35,-5.24 -23.84,1.04 -5.14,4.97 -7.1,11.23 -7.43,18.29 z"
+     id="path318" />
+  <path
+     class="cls-4"
+     d="m 340.73,221.75 c 0,7.66 -0.06,14.7 0.04,21.74 0.03,1.94 -0.41,2.85 -2.52,2.69 -1.81,-0.14 -3.44,0.17 -3.43,-2.69 0.11,-20.53 0.05,-41.05 0.05,-61.58 0,-0.63 -0.06,-1.26 0.03,-1.88 0.14,-0.93 0.23,-2.55 0.61,-2.64 1.44,-0.32 3.01,-0.26 4.49,-0.03 0.35,0.05 0.69,1.33 0.71,2.05 0.03,1.59 -0.15,3.19 0.01,5.19 7.33,-7.47 15.77,-10.64 25.91,-7.51 5.5,1.7 9.89,5 13.17,9.71 7.75,11.18 6.8,25.94 -2.32,35.69 -4.99,5.34 -11.26,7.79 -18.52,7.89 -7.28,0.11 -12.99,-3.29 -18.24,-8.63 z m 38.05,-18.31 c 0.25,-4.47 -1.03,-8.6 -3.34,-12.45 -5.7,-9.47 -18.83,-12.12 -27.09,-5.45 -8.05,6.5 -10.74,17.14 -6.77,26.67 5.26,12.62 20.14,16.36 30.21,7.52 4.86,-4.27 7.08,-9.79 6.99,-16.3 z"
+     id="path319" />
+  <path
+     class="cls-4"
+     d="m 517.66,184.96 v -7.55 c 0.88,0 1.4,0 1.92,0 5.21,0.11 5.16,0.11 5.13,5.46 -0.07,14.53 -0.1,29.05 -0.14,43.58 0,2.89 0,2.8 -4.26,2.73 -2.28,-0.04 -3.09,-0.83 -2.59,-3.1 0.26,-1.19 0.15,-2.46 0.24,-4.4 -1.42,1.12 -2.39,1.81 -3.28,2.6 -10.53,9.28 -26.29,7.79 -35.07,-3.32 -10.27,-13.01 -7.09,-32.64 6.59,-41.33 8.92,-5.67 22.49,-5.21 30.23,4.34 0.16,0.2 0.4,0.33 1.23,0.99 z m -18.3,-3.1 c -4.7,-0.06 -8.8,1.41 -12.32,4.52 -7.37,6.51 -9.66,18.01 -5.33,26.81 6.72,13.67 23.62,15.31 32.82,3.18 5.34,-7.04 5.59,-17.7 0.44,-25.49 -3.67,-5.56 -8.79,-8.8 -15.61,-9.03 z"
+     id="path320" />
+  <path
+     class="cls-2"
+     d="m 600.54,187.27 c 0.16,-2.6 0.17,-4.45 0.42,-6.27 0.2,-1.48 0.44,-3.28 2.56,-3.11 1.92,0.15 3.31,0.95 3.3,3.36 -0.1,15.78 -0.1,31.56 -0.15,47.34 0,1.7 -0.21,3.16 -2.54,3.33 -2.46,0.18 -2.9,-1.28 -3.06,-3.09 -0.16,-1.85 -0.2,-3.71 -0.32,-6.21 -1.16,0.95 -2.05,1.47 -2.67,2.22 -10.05,12.2 -31,11.4 -39.19,-5.91 -6.22,-13.14 -3.28,-28.68 6.97,-37.32 8.51,-7.17 25.07,-7.16 32.35,3.06 0.51,0.72 1.17,1.33 2.33,2.63 z m -39.18,17.69 c 0.66,3.13 1,6.38 2.04,9.38 4.69,13.5 20.88,17.55 30.91,7.85 9.53,-9.21 8.99,-27.09 -1.06,-35.67 -7.12,-6.08 -17.71,-5.85 -24.49,0.65 -5.01,4.81 -6.97,10.9 -7.4,17.8 z"
+     id="path321" />
+  <path
+     class="cls-4"
+     d="m 396.35,205.22 c 0.62,8.71 6.86,16.58 14.62,18.76 7.48,2.11 15.29,-0.66 19.99,-7.09 0.37,-0.51 0.71,-1.03 1.03,-1.57 1.4,-2.42 3.81,-2.9 5.65,-0.83 0.51,0.57 0.43,2.26 -0.04,3.03 -4.56,7.45 -10.94,12.14 -19.96,12.82 -15.97,1.2 -25.71,-11.48 -27.08,-23.55 -1,-8.8 1.4,-16.7 7.63,-23.19 12.88,-13.42 35.32,-8.57 41.36,8.98 1.04,3.01 1.27,6.29 1.94,9.43 0.5,2.32 -0.22,3.21 -2.73,3.14 -5.47,-0.16 -10.95,-0.05 -16.43,-0.05 -7.9,0 -15.8,0 -23.71,0 -0.7,0 -1.4,0.07 -2.27,0.11 z m 0.21,-5.46 h 38.73 c -1.57,-11.2 -9.59,-18.16 -20.22,-17.83 -8.82,0.28 -17.78,8.8 -18.51,17.83 z"
+     id="path322" />
+  <path
+     class="cls-2"
+     d="m 766.31,176.58 c 15.25,-0.05 26.82,12.16 26.8,28.27 -0.02,16.36 -11.53,28.16 -27.48,28.18 -15.02,0.02 -26.66,-12.14 -26.67,-27.87 -0.01,-16.59 11.41,-28.54 27.35,-28.58 z m 2.1,50.78 c 6,-0.13 12.03,-3.64 15.74,-10.86 2.73,-5.31 3.03,-10.98 2.2,-16.77 -2.06,-14.29 -18.52,-22.32 -30.64,-14.74 -8.31,5.2 -11.11,13.31 -10.39,22.71 0.86,11.31 9.97,19.71 23.09,19.66 z"
+     id="path323" />
+  <path
+     class="cls-2"
+     d="m 766.31,176.58 c 15.25,-0.05 26.82,12.16 26.8,28.27 -0.02,16.36 -11.53,28.16 -27.48,28.18 -15.02,0.02 -26.66,-12.14 -26.67,-27.87 -0.01,-16.59 11.41,-28.54 27.35,-28.58 z m 2.1,50.78 c 6,-0.13 12.03,-3.64 15.74,-10.86 2.73,-5.31 3.03,-10.98 2.2,-16.77 -2.06,-14.29 -18.52,-22.32 -30.64,-14.74 -8.31,5.2 -11.11,13.31 -10.39,22.71 0.86,11.31 9.97,19.71 23.09,19.66 z"
+     id="path324" />
+  <path
+     class="cls-2"
+     d="m 809.76,186.33 c 0.77,-0.83 1.53,-1.66 2.31,-2.48 7.45,-7.91 20.16,-9.82 28.25,-4.18 5.18,3.6 7.09,9.05 7.26,14.91 0.33,11.37 0.13,22.76 0.21,34.14 0.01,1.92 -0.43,3.1 -2.65,3.04 -2.2,-0.06 -3.22,-0.95 -3.21,-3.27 0.04,-8.78 0.03,-17.57 -0.1,-26.35 -0.05,-3.21 -0.09,-6.5 -0.81,-9.6 -2.08,-9.03 -12.48,-13.42 -21.08,-8.89 -6.46,3.4 -10.96,8.21 -10.86,16.21 0.11,9.5 -0.14,19 -0.16,28.5 0,2.04 -0.26,3.56 -2.84,3.44 -2.45,-0.11 -3.06,-1.36 -3.05,-3.66 0.08,-15.33 0.03,-30.65 0.06,-45.98 0,-1.43 -0.4,-3.05 1.87,-3.55 2.93,-0.64 3.8,-0.16 3.9,2.87 0.05,1.55 0,3.1 0,4.66 0.3,0.07 0.59,0.13 0.89,0.2 z"
+     id="path325" />
+  <path
+     class="cls-2"
+     d="m 878.63,175.96 c 6.04,0.61 11.46,2.08 15.75,6.44 0.74,0.75 1.55,1.66 1.77,2.62 0.2,0.88 -0.11,2.18 -0.7,2.81 -0.42,0.44 -1.84,0.37 -2.57,0.02 -1.52,-0.74 -2.84,-1.87 -4.29,-2.76 -4.8,-2.94 -9.95,-4.02 -15.47,-2.57 -4.16,1.09 -6.85,4.11 -7.15,7.79 -0.3,3.79 1.45,6.68 5.73,8.44 3.96,1.62 8.18,2.64 12.15,4.25 3.21,1.3 6.45,2.74 9.27,4.72 7.15,5.02 6.44,16.03 -0.67,21.29 -9.62,7.12 -26.42,4.79 -33.66,-4.67 -0.53,-0.69 -1.19,-1.57 -1.17,-2.34 0.03,-0.95 0.49,-2.14 1.19,-2.71 0.5,-0.41 1.89,-0.26 2.55,0.15 1.42,0.9 2.66,2.11 3.93,3.24 5.26,4.65 11.37,6.25 18.24,5.03 6.4,-1.15 10,-6.18 8.44,-11.67 -0.96,-3.41 -3.69,-5 -6.68,-6.09 -4.37,-1.6 -8.97,-2.65 -13.22,-4.5 -3.21,-1.4 -6.69,-3.12 -8.92,-5.68 -6.18,-7.08 -3.11,-17.86 5.89,-21.43 3.03,-1.2 6.38,-1.6 9.58,-2.36 z"
+     id="path326" />
+  <path
+     class="cls-4"
+     d="m 455.36,186.01 c 0.9,-1.16 1.79,-2.32 2.69,-3.48 3.62,-4.73 8.41,-6.81 14.33,-6.23 1.14,0.11 2.7,0.21 2.14,1.92 -0.46,1.4 0.2,3.95 -2.43,3.76 -4.25,-0.31 -8.07,0.41 -11.01,3.72 -3.48,3.93 -5.8,8.4 -5.85,13.78 -0.09,8.95 -0.16,17.9 -0.13,26.85 0,1.94 -0.35,3.03 -2.61,3 -2.16,-0.03 -3.54,-0.31 -3.52,-3.03 0.09,-14.77 0.03,-29.54 0.03,-44.31 0,-0.27 0.04,-0.54 0.04,-0.8 0.02,-3.55 1.21,-4.51 4.79,-3.56 0.54,0.14 1.17,1.22 1.19,1.88 0.06,2.09 -0.16,4.18 -0.27,6.27 0.2,0.08 0.41,0.16 0.61,0.24 z"
+     id="path327" />
+  <g
+     id="g336"
+     transform="translate(-9.94,-530.47)">
+    <path
+       class="cls-4"
+       d="m 279.2,652.82 c -3.42,-1.97 -6.14,-4.69 -8.15,-8.15 -2.01,-3.46 -3.02,-7.29 -3.02,-11.48 0,-4.19 1.01,-8.01 3.02,-11.47 2.01,-3.46 4.73,-6.18 8.15,-8.15 3.42,-1.97 7.17,-2.96 11.23,-2.96 3.18,0 6.17,0.56 8.97,1.69 2.8,1.13 5.1,2.72 6.92,4.77 l -3.68,3.68 c -1.37,-1.69 -3.12,-2.99 -5.25,-3.9 -2.13,-0.91 -4.43,-1.36 -6.89,-1.36 -3.06,0 -5.91,0.74 -8.55,2.2 -2.64,1.47 -4.75,3.54 -6.34,6.22 -1.59,2.68 -2.39,5.77 -2.39,9.27 0,3.5 0.79,6.59 2.39,9.27 1.59,2.68 3.71,4.75 6.37,6.22 2.66,1.47 5.5,2.2 8.52,2.2 3.02,0 5.32,-0.45 7.28,-1.36 1.95,-0.91 3.63,-2.1 5.04,-3.59 1.05,-1.13 1.89,-2.49 2.54,-4.08 0.64,-1.59 1.05,-3.35 1.21,-5.28 h -16 v -4.77 h 20.78 c 0.2,1.13 0.3,2.17 0.3,3.14 0,2.66 -0.42,5.24 -1.27,7.76 -0.85,2.52 -2.19,4.72 -4.05,6.61 -3.99,4.31 -9.28,6.46 -15.88,6.46 -4.07,0 -7.81,-0.99 -11.23,-2.96 z"
+       id="path328" />
+    <path
+       class="cls-4"
+       d="m 323.71,653.67 c -2.34,-1.41 -4.16,-3.35 -5.47,-5.83 -1.31,-2.48 -1.96,-5.26 -1.96,-8.36 0,-3.1 0.61,-5.72 1.84,-8.21 1.23,-2.5 2.97,-4.49 5.22,-5.98 2.25,-1.49 4.87,-2.23 7.85,-2.23 2.98,0 5.64,0.67 7.85,2.02 2.21,1.35 3.92,3.21 5.1,5.59 1.19,2.38 1.78,5.09 1.78,8.15 0,0.6 -0.06,1.13 -0.18,1.57 H 321.4 c 0.12,2.34 0.68,4.31 1.69,5.92 1.01,1.61 2.28,2.82 3.84,3.62 1.55,0.81 3.17,1.21 4.86,1.21 3.95,0 6.99,-1.85 9.12,-5.56 l 4.35,2.11 c -1.33,2.5 -3.13,4.47 -5.41,5.92 -2.27,1.45 -5.02,2.17 -8.24,2.17 -2.94,0 -5.58,-0.7 -7.91,-2.11 z m 16.79,-17.52 c -0.08,-1.29 -0.44,-2.58 -1.09,-3.87 -0.64,-1.29 -1.66,-2.38 -3.05,-3.26 -1.39,-0.89 -3.13,-1.33 -5.22,-1.33 -2.42,0 -4.46,0.78 -6.13,2.33 -1.67,1.55 -2.77,3.59 -3.29,6.13 z"
+       id="path329" />
+    <path
+       class="cls-4"
+       d="m 359.37,654.69 c -1.07,-0.4 -1.96,-0.95 -2.69,-1.63 -0.81,-0.76 -1.41,-1.65 -1.81,-2.66 -0.4,-1.01 -0.6,-2.23 -0.6,-3.68 v -18.06 h -5.37 v -4.65 h 5.37 v -8.7 h 5.13 v 8.7 h 7.49 v 4.65 h -7.49 v 16.79 c 0,1.69 0.32,2.94 0.97,3.74 0.76,0.89 1.87,1.33 3.32,1.33 1.17,0 2.29,-0.34 3.38,-1.03 v 5.01 c -0.6,0.28 -1.22,0.48 -1.84,0.6 -0.62,0.12 -1.42,0.18 -2.39,0.18 -1.25,0 -2.41,-0.2 -3.47,-0.6 z"
+       id="path330" />
+    <path
+       class="cls-4"
+       d="m 387.55,617.25 c -0.72,-0.72 -1.09,-1.59 -1.09,-2.6 0,-1.01 0.36,-1.86 1.09,-2.57 0.72,-0.7 1.59,-1.06 2.6,-1.06 1.01,0 1.87,0.35 2.6,1.06 0.72,0.7 1.09,1.56 1.09,2.57 0,1.01 -0.35,1.87 -1.06,2.6 -0.7,0.72 -1.58,1.09 -2.63,1.09 -1.05,0 -1.87,-0.36 -2.6,-1.09 z m 0.06,6.76 h 5.07 v 30.8 h -5.07 z"
+       id="path331" />
+    <path
+       class="cls-4"
+       d="m 408.84,654.69 c -1.07,-0.4 -1.96,-0.95 -2.69,-1.63 -0.81,-0.76 -1.41,-1.65 -1.81,-2.66 -0.4,-1.01 -0.6,-2.23 -0.6,-3.68 v -18.06 h -5.37 v -4.65 h 5.37 v -8.7 h 5.13 v 8.7 h 7.49 v 4.65 h -7.49 v 16.79 c 0,1.69 0.32,2.94 0.97,3.74 0.76,0.89 1.87,1.33 3.32,1.33 1.17,0 2.29,-0.34 3.38,-1.03 v 5.01 c -0.6,0.28 -1.22,0.48 -1.84,0.6 -0.62,0.12 -1.42,0.18 -2.39,0.18 -1.25,0 -2.41,-0.2 -3.47,-0.6 z"
+       id="path332" />
+    <path
+       class="cls-4"
+       d="m 438.94,628.66 h -5.68 v -4.65 h 5.68 v -3.32 c 0,-1.93 0.44,-3.62 1.33,-5.07 0.89,-1.45 2.07,-2.57 3.56,-3.35 1.49,-0.79 3.14,-1.18 4.95,-1.18 1.81,0 3.24,0.24 4.53,0.72 v 5.01 c -0.72,-0.28 -1.41,-0.51 -2.05,-0.69 -0.64,-0.18 -1.41,-0.27 -2.29,-0.27 -1.33,0 -2.48,0.47 -3.44,1.42 -0.97,0.95 -1.45,2.26 -1.45,3.96 v 2.78 h 7.91 v 4.65 h -7.91 v 26.15 h -5.13 v -26.15 z"
+       id="path333" />
+    <path
+       class="cls-4"
+       d="m 458.27,624.01 h 4.89 v 4.95 h 0.24 c 0.6,-1.69 1.77,-3.09 3.5,-4.2 1.73,-1.11 3.54,-1.66 5.44,-1.66 1.41,0 2.62,0.2 3.62,0.6 v 5.56 c -1.29,-0.64 -2.74,-0.97 -4.35,-0.97 -1.49,0 -2.86,0.42 -4.11,1.27 -1.25,0.85 -2.24,1.98 -2.99,3.41 -0.75,1.43 -1.12,2.97 -1.12,4.62 v 17.21 h -5.13 V 624 Z"
+       id="path334" />
+    <path
+       class="cls-4"
+       d="m 485.15,653.61 c -2.42,-1.45 -4.3,-3.42 -5.65,-5.92 -1.35,-2.5 -2.02,-5.25 -2.02,-8.27 0,-3.02 0.67,-5.78 2.02,-8.27 1.35,-2.5 3.23,-4.47 5.65,-5.92 2.42,-1.45 5.13,-2.17 8.15,-2.17 3.02,0 5.74,0.72 8.15,2.17 2.42,1.45 4.3,3.42 5.65,5.92 1.35,2.5 2.02,5.25 2.02,8.27 0,3.02 -0.67,5.78 -2.02,8.27 -1.35,2.5 -3.23,4.47 -5.65,5.92 -2.42,1.45 -5.13,2.17 -8.15,2.17 -3.02,0 -5.74,-0.72 -8.15,-2.17 z m 13.43,-3.9 c 1.63,-0.95 2.94,-2.3 3.93,-4.08 0.99,-1.77 1.48,-3.84 1.48,-6.22 0,-2.38 -0.49,-4.45 -1.48,-6.22 -0.99,-1.77 -2.29,-3.13 -3.93,-4.08 -1.63,-0.95 -3.39,-1.42 -5.28,-1.42 -1.89,0 -3.66,0.47 -5.31,1.42 -1.65,0.95 -2.97,2.31 -3.96,4.08 -0.99,1.77 -1.48,3.85 -1.48,6.22 0,2.37 0.49,4.45 1.48,6.22 0.99,1.77 2.3,3.13 3.96,4.08 1.65,0.95 3.42,1.42 5.31,1.42 1.89,0 3.65,-0.47 5.28,-1.42 z"
+       id="path335" />
+    <path
+       class="cls-4"
+       d="m 514.5,624.01 h 4.89 v 4.53 h 0.24 c 0.89,-1.57 2.21,-2.88 3.99,-3.93 1.77,-1.05 3.64,-1.57 5.62,-1.57 2.25,0 4.22,0.54 5.89,1.63 1.67,1.09 2.87,2.54 3.59,4.35 1.09,-1.81 2.53,-3.26 4.32,-4.35 1.79,-1.09 3.87,-1.63 6.25,-1.63 3.54,0 6.21,1.08 8,3.23 1.79,2.15 2.69,5.08 2.69,8.79 v 19.75 h -5.07 v -18.96 c 0,-2.86 -0.58,-4.93 -1.75,-6.22 -1.17,-1.29 -2.9,-1.93 -5.19,-1.93 -1.53,0 -2.92,0.44 -4.17,1.33 -1.25,0.89 -2.23,2.07 -2.93,3.56 -0.7,1.49 -1.06,3.1 -1.06,4.83 v 17.39 h -5.13 v -18.9 c 0,-2.9 -0.58,-4.99 -1.75,-6.28 -1.17,-1.29 -2.88,-1.93 -5.13,-1.93 -1.53,0 -2.92,0.45 -4.17,1.36 -1.25,0.91 -2.23,2.11 -2.93,3.62 -0.7,1.51 -1.06,3.13 -1.06,4.86 v 17.27 h -5.13 v -30.8 z"
+       id="path336" />
+  </g>
+</svg>
